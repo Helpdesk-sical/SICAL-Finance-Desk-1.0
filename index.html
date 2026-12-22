@@ -876,7 +876,7 @@ async function upload(s, file) {
 function draw() {
   const menus = allowedMenus();
   if (!menus.includes(view)) view = menus[0];
-  $('#themeBtn').textContent = theme === 'light' ? ' ' : '';
+  $('#themeBtn').textContent = theme === 'light' ? '🌙' : '☀️';
   $('#nav').innerHTML = menus.map(k => `<button data-v="${k}" class="${k == view ? 'on' : ''}" style="--h:${S[k]?.h || 'var(--accent)'}">${MENU[k]}</button>`).join('');
   $('#main').innerHTML = view == 'dash' ? dash() : view == 'rep' ? report() : view == 'adm' ? admin() : entry(view);
 }
